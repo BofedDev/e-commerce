@@ -1,19 +1,20 @@
 Технологічний стек:
-React
-JavaScript
-Redux Toolkit
-RTK Query для роботи з API, кешування та керування серверним станом
-React Hook Form для роботи з формами
-MUI для UI-компонентів
-PropTypes для перевірки props у JavaScript-компонентах https://www.npmjs.com/package/prop-types
-DummyJSON API як джерело даних
-https://reactrouter.com/start/data/installation
+
+React (JavaScript)
+React Router ([https://reactrouter.com/start/data/installation](https://reactrouter.com/start/data/installation))
+Redux Toolkit + RTK Query — для роботи з API, кешування та керування серверним станом
+React Hook Form — для роботи з формами
+MUI (Material UI) — для UI-компонентів
+PropTypes — для перевірки props у JavaScript-компонентах ([https://www.npmjs.com/package/prop-types](https://www.npmjs.com/package/prop-types))
+DummyJSON API — як джерело даних
+
 Джерела для реалізації:
 
 UI-прототип: готовий безкоштовний Figma template інтернет-магазину
 API: DummyJSON
-MUI для UI-компонентів
+UI-бібліотека: MUI (Material UI)
 Стан застосунку: Redux Toolkit + RTK Query
+
 Основний функціонал:
 
 перегляд списку товарів
@@ -37,9 +38,9 @@ Redux Toolkit використовується для глобального с�
 React Hook Form використовується для реалізації форм авторизації, оформлення замовлення та інших сценаріїв введення даних з валідацією та керуванням станом полів.
 
 Роль UI-бібліотеки:
-shadcn/ui використовується для побудови сучасного інтерфейсу на базі готових компонентів, зокрема кнопок, полів введення, checkbox, dialog, select та інших елементів. Checkbox у shadcn/ui побудований на базі Radix UI.
+MUI (Material UI) використовується для побудови сучасного інтерфейсу на базі готових компонентів — зокрема кнопок (Button), полів введення (TextField), Checkbox, Dialog, Select, карток та елементів навігації — а також для централізованої темизації, стилізації та адаптивної сітки.
 
 Результат проєкту:
-У результаті має бути реалізований frontend інтернет-магазину, який демонструє роботу з REST API, сучасний підхід до побудови інтерфейсів на React, керування локальним і серверним станом, роботу з формами та компонентний підхід до розробки.
+У результаті реалізовано frontend інтернет-магазину, який демонструє роботу з REST API, сучасний підхід до побудови інтерфейсів на React, керування локальним і серверним станом, роботу з формами, валідацію props через PropTypes та компонентний підхід до розробки.
 
 Посилання на Netlify: https://gorgeous-sopapillas-a408af.netlify.app/
